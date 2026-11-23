@@ -105,6 +105,8 @@
 
 ## 最近内容
 
+- 2026-11-23：[Feature Flag Rollout Reviewer 离线校验器](https://github.com/a-bo/ai-project-ideas/blob/main/docs/feature-flag-rollout-reviewer-validator.md) 已提供单环境、证据 ID、阶段顺序、停止条件、回滚角色与观测归属的合成记录校验，10 个验收测试通过；附[中文短帖](https://github.com/a-bo/ai-project-ideas/blob/main/content/2026-11-23-feature-flag-rollout-validator.md)。只运行合成 fixture，未连接或修改远程 flag、监控或生产环境，也未执行放量、回滚或审批。
+
 - 2026-11-20：[ManiSkill 首个 episode 复查路线](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/roadmap/maniskill-first-episode-record.md) 新增 E0–E4 记录门禁，要求先固定任务卡、版本/资产、观测与控制模式、reset seed、两个结束信号和证据，再比较策略；附[中文短帖](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/content/2026-11-20-maniskill-first-episode.md)。本次仅核验官方资料，未安装 ManiSkill、运行仿真、训练策略、生成视频或控制硬件。
 
 - 2026-11-18：[AI Feature Flag Rollout Reviewer](https://github.com/a-bo/ai-project-ideas/blob/main/ideas/ai-feature-flag-rollout-reviewer.md) 新增完整 MVP 方案，将操作者导出的开关快照、灰度阶段和摘要观测分为可回查事实、阻断项、待确认问题与人工动作；附[中文短帖](https://github.com/a-bo/ai-project-ideas/blob/main/content/2026-11-18-feature-flag-rollout-reviewer.md)。本次仅完成设计，未读取或修改远程开关、监控或生产控制面，未运行灰度/回滚或宣告发布成功。
