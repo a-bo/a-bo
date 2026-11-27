@@ -105,6 +105,8 @@
 
 ## 最近内容
 
+- 2026-11-27：[MuJoCo 接触与初始状态复查路线](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/roadmap/mujoco-contact-initial-state-review.md) 新增 C0–C5 人工复查顺序：固定模型身份、初态来源、候选 geom 过滤与导入 contact 日志，避免由截图或静态 XML 推出运行时接触；附[中文短帖](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/content/2026-11-27-mujoco-contact-review.md)。本次仅核验官方资料，未安装/运行 MuJoCo、加载模型、执行 `mj_step`、训练策略或控制硬件。
+
 - 2026-11-25：[AI Database Migration Evidence Reviewer](https://github.com/a-bo/ai-project-ideas/blob/main/ideas/ai-database-migration-evidence-reviewer.md) 新增完整 MVP 方案：把操作者导入的迁移意图、schema 摘要、影响清单、演练与回退准备分为可回查事实、阻断项、待确认问题与人工动作；附[中文短帖](https://github.com/a-bo/ai-project-ideas/blob/main/content/2026-11-25-database-migration-evidence-reviewer.md)。本次仅完成设计，未连接数据库、读取真实 schema、生成/执行 SQL、备份、迁移、回退或访问生产数据。
 
 
