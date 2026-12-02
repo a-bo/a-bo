@@ -103,7 +103,9 @@
 - Courses
 - Roadmap
 
-## 最近内容\n\n- 2026-11-30：[Database Migration Evidence Reviewer 离线校验器](https://github.com/a-bo/ai-project-ideas/blob/main/docs/database-migration-evidence-reviewer-validator.md) 已为合成单环境迁移 review 记录提供 evidence、快照、演练与回退准备的结构校验，10 个验收测试通过；附[中文短帖](https://github.com/a-bo/ai-project-ideas/blob/main/content/2026-11-30-database-migration-evidence-validator.md)。只运行合成 fixture，未连接数据库、读取真实 schema、执行 SQL、备份、迁移或回退。
+## 最近内容\n\n- 2026-12-02：[robosuite 首个 Lift reset 复查路线](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/roadmap/robosuite-lift-reset-review.md) 新增 R0–R4：固定 robosuite/MuJoCo/Python 来源、Lift/Panda 与渲染/观测契约，只保存一次 `reset()` 的实际观测和 `env.step()` 为 0 的零动作证据；附[中文短帖](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/content/2026-12-02-robosuite-lift-reset.md)。本次仅核验官方资料，未安装 robosuite/MuJoCo、运行 reset、渲染、随机 action、训练或控制硬件。
+
+- 2026-11-30：[Database Migration Evidence Reviewer 离线校验器](https://github.com/a-bo/ai-project-ideas/blob/main/docs/database-migration-evidence-reviewer-validator.md) 已为合成单环境迁移 review 记录提供 evidence、快照、演练与回退准备的结构校验，10 个验收测试通过；附[中文短帖](https://github.com/a-bo/ai-project-ideas/blob/main/content/2026-11-30-database-migration-evidence-validator.md)。只运行合成 fixture，未连接数据库、读取真实 schema、执行 SQL、备份、迁移或回退。
 
 - 2026-11-27：[MuJoCo 接触与初始状态复查路线](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/roadmap/mujoco-contact-initial-state-review.md) 新增 C0–C5 人工复查顺序：固定模型身份、初态来源、候选 geom 过滤与导入 contact 日志，避免由截图或静态 XML 推出运行时接触；附[中文短帖](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/content/2026-11-27-mujoco-contact-review.md)。本次仅核验官方资料，未安装/运行 MuJoCo、加载模型、执行 `mj_step`、训练策略或控制硬件。
 
