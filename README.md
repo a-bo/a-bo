@@ -103,7 +103,7 @@
 - Courses
 - Roadmap
 
-## 最近内容\n\n- 2026-12-02：[robosuite 首个 Lift reset 复查路线](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/roadmap/robosuite-lift-reset-review.md) 新增 R0–R4：固定 robosuite/MuJoCo/Python 来源、Lift/Panda 与渲染/观测契约，只保存一次 `reset()` 的实际观测和 `env.step()` 为 0 的零动作证据；附[中文短帖](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/content/2026-12-02-robosuite-lift-reset.md)。本次仅核验官方资料，未安装 robosuite/MuJoCo、运行 reset、渲染、随机 action、训练或控制硬件。
+## 最近内容\n\n- 2026-12-04：[robosuite reset 证据记录校验器](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/roadmap/robosuite-lift-reset-record-validator.md) 新增 Lift/Panda 零 action reset 记录的离线结构检查；已对完全合成的 blocked/R0 fixture 与 10 个 Node.js 测试执行验证，未运行 robosuite/MuJoCo 或仿真。附[中文短帖](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/content/2026-12-04-robosuite-reset-record-validator.md)。\n\n- 2026-12-02：[robosuite 首个 Lift reset 复查路线](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/roadmap/robosuite-lift-reset-review.md) 新增 R0–R4：固定 robosuite/MuJoCo/Python 来源、Lift/Panda 与渲染/观测契约，只保存一次 `reset()` 的实际观测和 `env.step()` 为 0 的零动作证据；附[中文短帖](https://github.com/a-bo/awesome-embodied-ai-cn/blob/main/content/2026-12-02-robosuite-lift-reset.md)。本次仅核验官方资料，未安装 robosuite/MuJoCo、运行 reset、渲染、随机 action、训练或控制硬件。
 
 - 2026-11-30：[Database Migration Evidence Reviewer 离线校验器](https://github.com/a-bo/ai-project-ideas/blob/main/docs/database-migration-evidence-reviewer-validator.md) 已为合成单环境迁移 review 记录提供 evidence、快照、演练与回退准备的结构校验，10 个验收测试通过；附[中文短帖](https://github.com/a-bo/ai-project-ideas/blob/main/content/2026-11-30-database-migration-evidence-validator.md)。只运行合成 fixture，未连接数据库、读取真实 schema、执行 SQL、备份、迁移或回退。
 
